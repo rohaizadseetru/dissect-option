@@ -5,14 +5,14 @@
 </g>
 <defs>
 <radialGradient id="paint0_radial_1490_4604" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(254.938 941.444) scale(679.19 400.722)">
-<stop offset="0.04" stop-color="#D0DCE1" stop-opacity="0.95"/>
-<stop offset="0.15" stop-color="#D0DCE1" stop-opacity="0.93"/>
-<stop offset="0.28" stop-color="#D0DCE1" stop-opacity="0.86"/>
-<stop offset="0.43" stop-color="#D0DCE1" stop-opacity="0.76"/>
-<stop offset="0.57" stop-color="#D0DCE1" stop-opacity="0.61"/>
-<stop offset="0.73" stop-color="#D0DCE1" stop-opacity="0.42"/>
-<stop offset="0.89" stop-color="#D0DCE1" stop-opacity="0.19"/>
-<stop offset="1" stop-color="#D0DCE1" stop-opacity="0"/>
+<stop offset="0.04" stop-color="#C8DFE3" stop-opacity="0.95"/>
+<stop offset="0.15" stop-color="#C8DFE3" stop-opacity="0.93"/>
+<stop offset="0.28" stop-color="#C8DFE3" stop-opacity="0.86"/>
+<stop offset="0.43" stop-color="#C8DFE3" stop-opacity="0.76"/>
+<stop offset="0.57" stop-color="#C8DFE3" stop-opacity="0.61"/>
+<stop offset="0.73" stop-color="#C8DFE3" stop-opacity="0.42"/>
+<stop offset="0.89" stop-color="#C8DFE3" stop-opacity="0.19"/>
+<stop offset="1" stop-color="#C8DFE3" stop-opacity="0"/>
 </radialGradient>
 <linearGradient id="paint1_linear_1490_4604" x1="321.529" y1="1329.15" x2="897.879" y2="602.334" gradientUnits="userSpaceOnUse">
 <stop stop-color="#00A8BE" stop-opacity="0.8"/>

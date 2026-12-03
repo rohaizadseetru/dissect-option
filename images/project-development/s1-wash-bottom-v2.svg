@@ -4,12 +4,12 @@
 </g>
 <defs>
 <linearGradient id="paint0_linear_0_5" x1="981.02" y1="510.51" x2="981.02" y2="8.26" gradientUnits="userSpaceOnUse">
-<stop offset="0.06" stop-color="#D0DCE1" stop-opacity="0"/>
-<stop offset="0.31" stop-color="#D0DCE1"/>
-<stop offset="0.51" stop-color="#D0DCE1"/>
-<stop offset="0.65" stop-color="#D0DCE1" stop-opacity="0.59"/>
-<stop offset="0.81" stop-color="#D0DCE1" stop-opacity="0.17"/>
-<stop offset="0.88" stop-color="#D0DCE1" stop-opacity="0"/>
+<stop offset="0.06" stop-color="#C8DFE3" stop-opacity="0"/>
+<stop offset="0.31" stop-color="#C8DFE3"/>
+<stop offset="0.51" stop-color="#C8DFE3"/>
+<stop offset="0.65" stop-color="#C8DFE3" stop-opacity="0.59"/>
+<stop offset="0.81" stop-color="#C8DFE3" stop-opacity="0.17"/>
+<stop offset="0.88" stop-color="#C8DFE3" stop-opacity="0"/>
 </linearGradient>
 </defs>
 </svg>

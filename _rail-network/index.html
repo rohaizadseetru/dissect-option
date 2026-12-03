@@ -42,7 +42,7 @@
     --teal:        #00A88F;  /* features bg, footer bg, active tab (node 20:4679 / 59:4249) */
     --ink-blue:    #193C98;  /* headings (node 257:13323, 257:16536) */
     --dot-active:  #EF4135;  /* hero carousel active dot (fig-dots.svg) — brand-red */
-    --page-bg:     #D0DCE1;  /* INFERRED: root frame fill is not exposed by the MCP server */
+    --page-bg:     #C8DFE3;  /* INFERRED: root frame fill is not exposed by the MCP server */
     --disc-title:  #2F2F2F;  /* INFERRED: Discover card titles are outlined text */
     --disc-meta:   #5F6B72;  /* INFERRED: Discover card meta line */
     --card-radius: 29.28px;  /* measured from fig-card-shadow.svg / fig-stations-bar.svg */
@@ -143,7 +143,7 @@
        lighter on the closed weight scale (400/500/600/700), on request. */
     --t-body:         18px;    --t-body-w:    400;  --t-body-lh:    22px;
     /* Eyebrow — the label above a stat, and the footer's careline */
-    --t-eyebrow:      18px;    --t-eyebrow-w: 600;  --t-eyebrow-lh: 22px;
+    --t-eyebrow:      16px;    --t-eyebrow-w: 600;  --t-eyebrow-lh: 22px;
     /* Caption — Discover meta, footer identity lines */
     --t-caption:      16px;    --t-caption-w: 400;  --t-caption-lh: 22px;
     /* Micro — duration badges, footer legal */
@@ -153,9 +153,9 @@
   @media (max-width: 1023px) {
     :root {
       --t-display:    24px;                         --t-display-lh: 1.2;
-      --t-title:      18px;                         --t-title-lh:   1.3;
+      --t-title:      20px;                         --t-title-lh:   1.3;
       --t-heading:    20px;                         --t-heading-lh: 26px;
-      --t-subheading: 18px;                         --t-subheading-lh: 24px;
+      --t-subheading: 20px;                         --t-subheading-lh: 24px;
       --t-stat:       16px;                         --t-stat-lh:    20px;
       /* 1.6 — flow mode has no fixed-height card to overflow, so body copy
          gets the leading the desktop canvas cannot afford. */
@@ -994,12 +994,12 @@
   .sp1-kwasa p { margin: 0; font-family: 'Bebas Neue', sans-serif; color: #06A990; font-size: 52.694px; line-height: 0.87; white-space: nowrap; text-transform: uppercase; }
   .sp1-stations { position: absolute; left: 429px; top: 10px; display: flex; align-items: baseline; }
   .sp1-stations .sp-num--sm { font-size: 83.297px; line-height: 0.87; }
-  .sp1-stations-label { position: absolute; left: 498px; top: 28px; font-family: 'Bebas Neue', sans-serif; color: #06A990; font-size: 41.288px; text-transform: uppercase; white-space: nowrap; }
+  .sp1-stations-label { position: absolute; left: 498px; top: 28px; font-family: 'Bebas Neue', sans-serif; color: #06A990; font-size: 44px; text-transform: uppercase; white-space: nowrap; }
   .sp1-dash-a { position: absolute; left: 498px; top: 11px; width: 124px; height: 6px; transform: rotate(-6.12deg); }
   .sp1-dash-b { position: absolute; left: 513px; top: 15px; width: 110px; height: 12px; }
   .sp1-underground { position: absolute; left: 302px; top: 101px; display: flex; align-items: flex-start; }
   .sp1-underground .sp-num--sm { font-size: 111.892px; line-height: 0.87; }
-  .sp1-underground-label { position: relative; top: 28.5px; margin-left: 0; font-family: 'Bebas Neue', sans-serif; color: #06A990; font-size: 45.611px; text-transform: uppercase; white-space: nowrap; }
+  .sp1-underground-label { position: relative; top: 28.5px; margin-left: 0; font-family: 'Bebas Neue', sans-serif; color: #06A990; font-size: 44px; text-transform: uppercase; white-space: nowrap; }
   .sp1-kajang { position: absolute; left: 679px; top: 133px; margin: 0; font-family: 'Bebas Neue', sans-serif; color: #06A990; font-size: 61.658px; line-height: 0.87; text-transform: uppercase; white-space: nowrap; }
 
   /* Panel 2 — 1.2K passengers. */
@@ -1028,7 +1028,7 @@
   .sp6-pin { flex: none; width: 110px; height: 150px; }
   .sp6-text { display: flex; flex-direction: column; justify-content: flex-end; }
   .sp6-text p { margin: 0; font-family: 'Bebas Neue', sans-serif; color: #06A990; line-height: 0.83; white-space: nowrap; text-transform: uppercase; }
-  .sp6-l1 { font-size: 46px; }
+  .sp6-l1 { font-size: 44px; }
   .sp6-l2, .sp6-l3 { font-size: 66px; }
 
   /* Panel 7 — PHASE 1. */
@@ -1060,7 +1060,7 @@
   .rts1-bukit p { margin: 0; font-family: 'Bebas Neue', sans-serif; color: #806239; font-size: 52.694px; line-height: 0.87; white-space: nowrap; text-transform: uppercase; }
   .rts1-stations { position: absolute; left: 462px; top: 10px; }
   .rts1-stations .rts1-num--sm { font-size: 83.297px; line-height: 0.87; }
-  .rts1-stations-label { position: absolute; left: 498px; top: 28px; font-family: 'Bebas Neue', sans-serif; color: #806239; font-size: 41.288px; text-transform: uppercase; white-space: nowrap; }
+  .rts1-stations-label { position: absolute; left: 498px; top: 28px; font-family: 'Bebas Neue', sans-serif; color: #806239; font-size: 44px; text-transform: uppercase; white-space: nowrap; }
   .rts1-dash-a { position: absolute; left: 498px; top: 11px; width: 124px; height: 6px; transform: rotate(-6.12deg); }
   .rts1-dash-b { position: absolute; left: 513px; top: 15px; width: 110px; height: 12px; }
   .rts1-woodlands { position: absolute; left: 679px; top: 67px; }
@@ -2217,7 +2217,7 @@
      node was rebuilt AWAY from.
 
      Same device as .ks-rule further down the page and now the same 1px
-     #d0dce1, so every divider on this page draws from one convention. The
+     #c8dfe3, so every divider on this page draws from one convention. The
      2px #EAEAEA that was here is the .ks-card BORDER colour, not .ks-rule's,
      so it matched neither despite the comment claiming it did.
 
@@ -2225,7 +2225,7 @@
      (4 rows: 320 -> 368), which is also why .ks-station is 1520 not 1420. */
   .ks-st-rule {
     position: absolute; left: 15px; width: 1186.96px; height: 0; /* -33, .ks-station's own width dropped by the same amount */
-    margin: 0; border: 0; border-top: 1px solid #d0dce1;
+    margin: 0; border: 0; border-top: 1px solid #c8dfe3;
   }
   .ks-st-rule-1 { top: 498px; }   /* 24px below the map's bottom edge (24 + 450) */
   .ks-st-rule-2 { top: 700px; }   /* 29px below the 4-line address block */
@@ -3694,7 +3694,7 @@
 
   .site-map-link {
     display: inline-block; margin-inline: -8px; padding: 4px 8px; border-radius: 8px;
-    color: #193c98; font-size: 12px; line-height: 1.45; text-decoration: none;
+    color: #193c98; font-size: 14px; line-height: 1.45; text-decoration: none;
     transition: background-color 200ms cubic-bezier(.33,0,.67,1), color 200ms cubic-bezier(.33,0,.67,1);
   }
   @media (min-width: 640px) { .site-map-link { font-size: 14px; } }
@@ -3714,7 +3714,7 @@
 
   .site-map-group {
     display: block;
-    margin: 12px 0 2px; color: rgba(25,60,151,.55); font-size: 12px; font-weight: 700;
+    margin: 12px 0 2px; color: rgba(25,60,151,.55); font-size: 14px; font-weight: 700;
     letter-spacing: .08em; text-transform: uppercase;
   }
   .site-map-col ul li:first-child .site-map-group { margin-top: 0; }
@@ -7868,7 +7868,7 @@ var applyArtScale = (function () {
   var ctx   = document.createElement('canvas').getContext('2d');
   var bg    = (function () {
     var m = /^#([0-9a-f]{6})$/i.exec(getComputedStyle(document.documentElement).getPropertyValue('--page-bg').trim());
-    var n = m ? parseInt(m[1], 16) : 0xD0DCE1;
+    var n = m ? parseInt(m[1], 16) : 0xC8DFE3;
     return [n >> 16, (n >> 8) & 255, n & 255];
   })();
 
