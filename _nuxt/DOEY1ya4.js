@@ -1,1 +1,0 @@
-import{_ as o}from"./CpQZc3O0.js";import{d as t,u as n,B as a,o as r}from"./Dvofgoxb.js";const u=t({__name:"index",setup(_){return n({title:"Our Network"}),(s,c)=>{const e=o;return r(),a(e,{tab:1,"sync-route":""})}}});export{u as default};
