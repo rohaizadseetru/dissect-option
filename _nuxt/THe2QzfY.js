@@ -1,0 +1,1 @@
+import{j as e,P as a}from"./B8H5GBoC.js";function i(n){function o(){n(window.location.hash)}e(()=>{window.location.hash&&n(window.location.hash),window.addEventListener("hashchange",o)}),a(()=>window.removeEventListener("hashchange",o))}export{i as u};
