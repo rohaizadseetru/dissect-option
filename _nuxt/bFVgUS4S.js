@@ -1,0 +1,1 @@
+import{_ as o}from"./oLj9PY45.js";import{d as t,u as n,C as a,o as _}from"./CyAXlkYY.js";import"./Cj3nNciR.js";const u=t({__name:"index",setup(r){return n({title:"Enhancing Mobilities"}),(s,c)=>{const e=o;return _(),a(e,{tab:1,"sync-route":""})}}});export{u as default};
