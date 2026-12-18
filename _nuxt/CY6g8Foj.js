@@ -1,1 +1,0 @@
-import{_ as t}from"./BtUQtdjy.js";import{i as n,o as s,c,b as a,O as r,f as _}from"./Cjh7eFAG.js";const l={},d={class:"flex min-h-screen flex-col"},f={id:"main-content",tabindex:"-1",class:"flex-1"};function i(e,m){const o=t;return s(),c("div",d,[a("main",f,[r(e.$slots,"default")]),_(o)])}const x=n(l,[["render",i]]);export{x as default};

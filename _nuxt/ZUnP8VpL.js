@@ -1,0 +1,1 @@
+import{i as o,o as s,c as r,O as c}from"./DVstem7X.js";const n={};function t(e,a){return s(),r("code",null,[c(e.$slots,"default")])}const _=Object.assign(o(n,[["render",t]]),{__name:"ProseCode"});export{_ as default};
